@@ -1,6 +1,17 @@
 "use client";
 
+import { useEffect } from "react";
+
 export default function ThemeToggle() {
+  // The script in layout.tsx applies the saved theme before the first paint.
+  // React can redraw the whole page afterwards (for example on a project that
+  // doesn't exist) and remove the class, so we apply it again once mounted.
+  useEffect(() => {
+    if (localStorage.getItem("theme") === "dark") {
+      document.documentElement.classList.add("dark");
+    }
+  }, []);
+
   function toggleTheme() {
     const isDark = document.documentElement.classList.toggle("dark");
     localStorage.setItem("theme", isDark ? "dark" : "light");
