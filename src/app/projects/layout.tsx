@@ -31,7 +31,7 @@ export default function ProjectsLayout({
             </Link>
           </li>
         </ol>
-        <span className="hidden text-marker sm:inline dark:text-marker-light">DRAWING SET · PROJECTS</span>
+        <span className="hidden text-marker sm:inline dark:text-marker-light">PROJECTS</span>
       </nav>
       {children}
     </div>
