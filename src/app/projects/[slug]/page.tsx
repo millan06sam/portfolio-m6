@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProject, getProjects } from "@/lib/projects";
 
@@ -37,15 +36,8 @@ export default async function ProjectPage({ params }: Props) {
   }
 
   return (
-    <article className="mx-auto max-w-3xl px-6 py-section motion-safe:animate-fade-up">
-      <Link
-        href="/projects"
-        className="font-display text-sm underline hover:text-marker focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:hover:text-marker-light dark:focus-visible:ring-marker-light"
-      >
-        ← All projects
-      </Link>
-
-      <div className="mt-8 flex items-center gap-4 font-display text-xs">
+    <article className="max-w-3xl py-section motion-safe:animate-fade-up">
+      <div className="flex items-center gap-4 font-display text-xs">
         <span className="text-marker dark:text-marker-light">
           {project.code} · {project.year}
         </span>

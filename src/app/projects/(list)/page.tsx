@@ -10,7 +10,7 @@ export default async function ProjectsPage() {
   const projects = await getProjects();
 
   return (
-    <section className="mx-auto max-w-6xl px-6 py-section">
+    <section className="py-section">
       <h1 className="font-display text-3xl font-semibold md:text-4xl">
         My projects
       </h1>

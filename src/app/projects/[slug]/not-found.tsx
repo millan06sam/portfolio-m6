@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function ProjectNotFound() {
   return (
-    <section className="mx-auto max-w-3xl px-6 py-section">
+    <section className="max-w-3xl py-section">
       <p className="font-display text-sm text-marker dark:text-marker-light">
         ERROR 404
       </p>
