@@ -12,7 +12,6 @@ export type Project = {
   repo?: string;
 };
 
-// The three "personal" projects are placeholders: replace them with real ones.
 const projects: Project[] = [
   {
     slug: "full-contact-forms",
@@ -50,31 +49,34 @@ const projects: Project[] = [
     repo: "https://github.com/millan06sam/portfolio-m6",
   },
   {
-    slug: "personal-project-one",
+    slug: "sample-project-a",
     code: "P-04",
-    title: "Personal project one",
-    summary: "Placeholder.",
-    description: "random project",
+    title: "Sample project A",
+    summary: "Sample entry to show the Personal filter.",
+    description:
+      "Sample entry, not a real project. It is here to show how the Personal filter and the project pages work.",
     tech: ["JavaScript", "Canva", "Blender"],
     type: "personal",
     year: 2025,
   },
   {
-    slug: "personal-project-two",
+    slug: "sample-project-b",
     code: "P-05",
-    title: "Personal project two",
-    summary: "Placeholder.",
-    description: "Nothing",
+    title: "Sample project B",
+    summary: "Sample entry to show the Personal filter.",
+    description:
+      "Sample entry, not a real project. It is here to show how the Personal filter and the project pages work.",
     tech: ["Python"],
     type: "personal",
     year: 2024,
   },
   {
-    slug: "personal-project-three",
+    slug: "sample-project-c",
     code: "P-06",
-    title: "Personal project three",
-    summary: "Placeholder.",
-    description: "project where I did stuff",
+    title: "Sample project C",
+    summary: "Sample entry to show the Personal filter.",
+    description:
+      "Sample entry, not a real project. It is here to show how the Personal filter and the project pages work.",
     tech: ["Unity", "C#", "Blender"],
     type: "personal",
     year: 2026,
